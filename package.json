@@ -13,6 +13,8 @@
   "description": "",
   "dependencies": {
     "@google/generative-ai": "^0.24.1",
-    "express": "^5.2.1"
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "node-fetch": "^3.3.2"
   }
 }
